@@ -1,4 +1,4 @@
-##[Documentation]
+## [Documentation]
 Proof of concept :
 Jeudi 27 Septembre
 - Les tests effectués avec le plugin Cordova google-nearby-message nous ont permis de valider que l'on peut s'envoyer des messages via le reseau WiFi uniquement.
