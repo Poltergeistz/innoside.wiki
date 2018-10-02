@@ -8,10 +8,18 @@ L'application de réalité augmenté doit envoyer des données de l'application 
 
 ## Solution
 
-Après plusieurs tests et recherches sur l'existance d'un plugin Cordova, nous nous sommes tournés vers React Native qui dispose d'un plugin Google Nearby Connection, a moins de développer un plugin Cordova basé sur la technologie Google Nearby Connection, 
+Google propose plusieurs technologies natives : 
+- Nearby Beacon
+- Nearby Message
+- Nearby Connection
+
+Après plusieurs tests et recherches sur l'existance d'un plugin Cordova, nous nous sommes tournés vers React Native qui dispose d'un plugin Google Nearby Connection, nous pensons qu'il est possible de développer un plugin Cordova basé sur la technologie Google Nearby Connection.
 
 ## Détails de la solution
 
+La technologie Nearby Connection établie un appareillage WiFi ou BLE il est possible de s'échanger trois types de fichiers : BYTES, FILE, Audio. 
+La distance théorique pour le WiFi est d'environ 100m, 30m pour le BLE (Bluetooth Low Energy) et 1.5m en Ultrasons (Ne traverse pas les murs).
+
 ## Avantages de la solution
 
-Pouvoir envoyer des données grâce à la technologie 
+Pouvoir envoyer des données hors internet grâce à la technologie Nearby Connection qui permet un mesh réseau en P2P STAR ou en P2P CLUSTER.
