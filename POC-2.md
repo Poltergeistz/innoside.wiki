@@ -8,7 +8,7 @@ L'application de réalité augmenté doit envoyer des données de l'application 
 
 ## Solution
 
-Google Nearby Connection
+Après plusieurs tests et recherches sur l'existance d'un plugin Cordova, nous nous sommes tournés vers React Native qui dispose d'un plugin Google Nearby Connection, a moins de développer un plugin Cordova basé sur la technologie Google Nearby Connection, 
 
 ## Détails de la solution
 
